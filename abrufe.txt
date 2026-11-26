@@ -1,0 +1,213 @@
+A-Record: 217.160.0.12  www: 217.160.0.12
+=== http://mw-projekt-navigation.com/
+Status 301 | Ziel: https://mw-projekt-navigation.com/ | Zeit: 0.308851s | TTFB: 0.308720s | GrÃ¶ÃŸe: 162
+Server: nginx
+Content-Type: text/html
+Expires: Thu, 26 Nov 2026 09:19:23 GMT
+Cache-Control: max-age=1200
+<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>nginx</center> </body> </html> 
+=== http://www.mw-projekt-navigation.com/
+Status 301 | Ziel: https://www.mw-projekt-navigation.com/ | Zeit: 0.252208s | TTFB: 0.252078s | GrÃ¶ÃŸe: 162
+Server: nginx
+Content-Type: text/html
+Expires: Thu, 26 Nov 2026 09:19:23 GMT
+Cache-Control: max-age=1200
+<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>nginx</center> </body> </html> 
+=== https://mw-projekt-navigation.com/
+Status 200 | Ziel:  | Zeit: 0.483416s | TTFB: 0.356483s | GrÃ¶ÃŸe: 49449
+Content-Type: text/html
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=3600
+Expires: Thu, 26 Nov 2026 09:59:23 GMT
+<!DOCTYPE html> <html lang="de"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- SEO:START (wird von tools/seo.py erzeugt, nicht von Hand Ã¤nd
+=== https://www.mw-projekt-navigation.com/
+Status 301 | Ziel: https://mw-projekt-navigation.com/ | Zeit: 0.328741s | TTFB: 0.328424s | GrÃ¶ÃŸe: 282
+Content-Type: text/html; charset=iso-8859-1
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=3600
+Expires: Thu, 26 Nov 2026 09:59:24 GMT
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"> <html><head> <title>301 Moved Permanently</title> </head><body> <h1>Moved Permanently</h1> <p>The document ha
+=== https://mw-projekt-navigation.com/index.html
+Status 301 | Ziel: https://mw-projekt-navigation.com/ | Zeit: 0.320410s | TTFB: 0.320101s | GrÃ¶ÃŸe: 282
+Content-Type: text/html; charset=iso-8859-1
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=3600
+Expires: Thu, 26 Nov 2026 09:59:24 GMT
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"> <html><head> <title>301 Moved Permanently</title> </head><body> <h1>Moved Permanently</h1> <p>The document ha
+=== https://mw-projekt-navigation.com/leistungen
+Status 200 | Ziel:  | Zeit: 0.373193s | TTFB: 0.366096s | GrÃ¶ÃŸe: 17938
+Content-Type: text/html
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=3600
+Expires: Thu, 26 Nov 2026 09:59:25 GMT
+<!DOCTYPE html> <html lang="de"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- SEO:START (wird von tools/seo.py erzeugt, nicht von Hand Ã¤nd
+=== https://mw-projekt-navigation.com/leistungen.html
+Status 301 | Ziel: https://mw-projekt-navigation.com/leistungen | Zeit: 0.320937s | TTFB: 0.320600s | GrÃ¶ÃŸe: 292
+Content-Type: text/html; charset=iso-8859-1
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=3600
+Expires: Thu, 26 Nov 2026 09:59:25 GMT
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"> <html><head> <title>301 Moved Permanently</title> </head><body> <h1>Moved Permanently</h1> <p>The document ha
+=== https://mw-projekt-navigation.com/leistungen/
+Status 301 | Ziel: https://mw-projekt-navigation.com/leistungen | Zeit: 0.447700s | TTFB: 0.447365s | GrÃ¶ÃŸe: 292
+Content-Type: text/html; charset=iso-8859-1
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=3600
+Expires: Thu, 26 Nov 2026 09:59:25 GMT
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"> <html><head> <title>301 Moved Permanently</title> </head><body> <h1>Moved Permanently</h1> <p>The document ha
+=== https://mw-projekt-navigation.com/ueber-uns
+Status 200 | Ziel:  | Zeit: 0.425775s | TTFB: 0.362344s | GrÃ¶ÃŸe: 23731
+Content-Type: text/html
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=3600
+Expires: Thu, 26 Nov 2026 09:59:26 GMT
+<!DOCTYPE html> <html lang="de"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- SEO:START (wird von tools/seo.py erzeugt, nicht von Hand Ã¤nd
+=== https://mw-projekt-navigation.com/referenzen
+Status 200 | Ziel:  | Zeit: 0.423897s | TTFB: 0.350747s | GrÃ¶ÃŸe: 25326
+Content-Type: text/html
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=3600
+Expires: Thu, 26 Nov 2026 09:59:26 GMT
+<!DOCTYPE html> <html lang="de"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- SEO:START (wird von tools/seo.py erzeugt, nicht von Hand Ã¤nd
+=== https://mw-projekt-navigation.com/impressum
+Status 200 | Ziel:  | Zeit: 0.368564s | TTFB: 0.361306s | GrÃ¶ÃŸe: 17655
+Content-Type: text/html
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=3600
+Expires: Thu, 26 Nov 2026 09:59:27 GMT
+<!DOCTYPE html> <html lang="de"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- SEO:START (wird von tools/seo.py erzeugt, nicht von Hand Ã¤nd
+=== https://mw-projekt-navigation.com/datenschutz
+Status 200 | Ziel:  | Zeit: 0.410499s | TTFB: 0.352068s | GrÃ¶ÃŸe: 21227
+Content-Type: text/html
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=3600
+Expires: Thu, 26 Nov 2026 09:59:27 GMT
+<!DOCTYPE html> <html lang="de"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- SEO:START (wird von tools/seo.py erzeugt, nicht von Hand Ã¤nd
+=== https://mw-projekt-navigation.com/projektsteuerung-aerztezentrum
+Status 200 | Ziel:  | Zeit: 0.431276s | TTFB: 0.358694s | GrÃ¶ÃŸe: 30745
+Content-Type: text/html
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=3600
+Expires: Thu, 26 Nov 2026 09:59:27 GMT
+<!DOCTYPE html> <html lang="de"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- SEO:START (wird von tools/seo.py erzeugt, nicht von Hand Ã¤nd
+=== https://mw-projekt-navigation.com/projektsteuerung-gewerbebau
+Status 200 | Ziel:  | Zeit: 0.430014s | TTFB: 0.350773s | GrÃ¶ÃŸe: 30465
+Content-Type: text/html
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=3600
+Expires: Thu, 26 Nov 2026 09:59:28 GMT
+<!DOCTYPE html> <html lang="de"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- SEO:START (wird von tools/seo.py erzeugt, nicht von Hand Ã¤nd
+=== https://mw-projekt-navigation.com/projektsteuerung-gewerbebau.html
+Status 301 | Ziel: https://mw-projekt-navigation.com/projektsteuerung-gewerbebau | Zeit: 0.316517s | TTFB: 0.316201s | GrÃ¶ÃŸe: 309
+Content-Type: text/html; charset=iso-8859-1
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=3600
+Expires: Thu, 26 Nov 2026 09:59:28 GMT
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"> <html><head> <title>301 Moved Permanently</title> </head><body> <h1>Moved Permanently</h1> <p>The document ha
+=== https://mw-projekt-navigation.com/kontakt.php
+Status 302 | Ziel: https://mw-projekt-navigation.com/ | Zeit: 0.362705s | TTFB: 0.362628s | GrÃ¶ÃŸe: 0
+Content-Type: text/html; charset=UTF-8
+Server: Apache
+
+=== https://mw-projekt-navigation.com/robots.txt
+Status 200 | Ziel:  | Zeit: 0.325862s | TTFB: 0.325752s | GrÃ¶ÃŸe: 395
+Content-Type: text/plain
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+# mw-projekt-navigation.com # Suchmaschinen und KI-Assistenten (ChatGPT, Claude, Perplexity, Gemini) dÃ¼rfen alles lesen. User-agent: * Allow: / Disallow: /kontakt.php  User-agent: GPTBot Allow: /  Us
+=== https://mw-projekt-navigation.com/sitemap.xml
+Status 200 | Ziel:  | Zeit: 0.318735s | TTFB: 0.318419s | GrÃ¶ÃŸe: 987
+Content-Type: application/xml
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+<?xml version="1.0" encoding="UTF-8"?> <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">   <url><loc>https://mw-projekt-navigation.com/</loc><lastmod>2026-10-21</lastmod><priority>1.0</prio
+=== https://mw-projekt-navigation.com/gibt-es-nicht
+Status 404 | Ziel:  | Zeit: 0.360882s | TTFB: 0.353770s | GrÃ¶ÃŸe: 17944
+Content-Type: text/html
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+<!DOCTYPE html> <html lang="de"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- SEO:START (wird von tools/seo.py erzeugt, nicht von Hand Ã¤nd
+=== https://mw-projekt-navigation.com/google3271cafb32c8877b.html
+Status 200 | Ziel:  | Zeit: 0.325030s | TTFB: 0.324717s | GrÃ¶ÃŸe: 53
+Content-Type: text/html
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=3600
+Expires: Thu, 26 Nov 2026 09:59:30 GMT
+google-site-verification: google3271cafb32c8877b.html
+=== https://mw-projekt-navigation.com/htaccess.txt
+Status 404 | Ziel:  | Zeit: 0.357964s | TTFB: 0.351005s | GrÃ¶ÃŸe: 17944
+Content-Type: text/html
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+<!DOCTYPE html> <html lang="de"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- SEO:START (wird von tools/seo.py erzeugt, nicht von Hand Ã¤nd
+=== https://mw-projekt-navigation.com/assets/logo-full.svg
+Status 200 | Ziel:  | Zeit: 0.322538s | TTFB: 0.322197s | GrÃ¶ÃŸe: 4241
+Content-Type: image/svg+xml
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=31536000
+Expires: Fri, 26 Nov 2027 08:59:31 GMT
+<?xml version="1.0" encoding="UTF-8" standalone="no"?> <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"> <svg width="100%" height="100%" viewBox="0 0 1
+=== https://mw-projekt-navigation.com/assets/logo-mark.svg
+Status 200 | Ziel:  | Zeit: 0.327765s | TTFB: 0.327478s | GrÃ¶ÃŸe: 3664
+Content-Type: image/svg+xml
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=31536000
+Expires: Fri, 26 Nov 2027 08:59:31 GMT
+<?xml version='1.0' encoding='UTF-8'?> <svg xmlns="http://www.w3.org/2000/svg" xmlns:serif="http://www.serif.com/" width="100%" height="100%" viewBox="194.38 220.99 694.02 536.00" version="1.1" xml:sp
+=== https://mw-projekt-navigation.com/assets/mw-entwicklung.webp
+Status 200 | Ziel:  | Zeit: 0.322067s | TTFB: 0.321751s | GrÃ¶ÃŸe: 4408
+Content-Type: image/webp
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=31536000
+Expires: Fri, 26 Nov 2027 08:59:31 GMT
+RIFF0  WEBPVP8 $  ĞM *ğ ğ >=ŒD"!¡“¹˜ Ä¦ï)ïŒ+bWï?Òü	=¯kü»ş½ï£bş¿ıõ¿8q•öÚOØÿZşóû¡ó§ùïë¹/ÑÀ¥ <À~Ë~Ú{¶ÿ©ıu÷ûaìügıwÿÿh?ø~Á_ä¿Üÿÿ÷ı‰ôÑıåøYşÍÿ‡ÓKU'Ğá»mÿ-ı/öÄ‡Í?†üŒİÖÔ›â¿h~ûøûÊ_ /ÆŸ„ü¿à™ 
+=== https://mw-projekt-navigation.com/assets/arztquartier-aussen.webp
+Status 200 | Ziel:  | Zeit: 0.550341s | TTFB: 0.369203s | GrÃ¶ÃŸe: 77372
+Content-Type: image/webp
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=31536000
+Expires: Fri, 26 Nov 2027 08:59:32 GMT
+RIFF4. WEBPVP8 (. Ğ$*kŸ>=‹D"!¡4 Ä²¥ö»g¥³‚Õèïúë“ë×·è¿åŸ/£¿ıŞãş£ÿœÀw¯ÿ¿ëÇúŸûÿTß>¾¬ÿ¦y£áõHómô`êŞ¡0ò'óş´|†{÷ßóï¿Ã{“ã¯ßú?Óú‹üãñ_í¿Çşîÿ˜ù±ıüÿó”^•üˆÿ+üúoı?æşBÿ+ş—şkûÇî÷ø?ßÊÿÏş÷şGƒ®óş¿
+=== https://mw-projekt-navigation.com/assets/arztquartier-strasse.webp
+Status 200 | Ziel:  | Zeit: 0.482691s | TTFB: 0.361115s | GrÃ¶ÃŸe: 49338
+Content-Type: image/webp
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=31536000
+Expires: Fri, 26 Nov 2027 08:59:32 GMT
+RIFF²À  WEBPVP8 ¦À  03*2h>=‹C¢!¡Ùf€ Ä³¶9Ñ¢)÷ş§9—ïyëöb†}Êı“g¹w´ôßÍãÕwõßI^hŞpıØŸİ­k|óøßõÿ‘hù|øÇïŸçëÿ—÷Eÿ·½ï]íôúåæ”ö±ı/ıŸó?•”ü ÿKıå×È_æßÖ¿ÖÿuüœøÀü/üÿé¿×x:ïê¿õÿ¯ööÿíó¿ÈşR|bşWşö>®
+=== https://mw-projekt-navigation.com/assets/fonts/inter-var-latin.woff2
+Status 200 | Ziel:  | Zeit: 0.481178s | TTFB: 0.359168s | GrÃ¶ÃŸe: 48256
+Content-Type: font/woff2
+Server: Apache
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: max-age=31536000
+Expires: Fri, 26 Nov 2027 08:59:33 GMT
+wOF2     ¼€    à   ¼                       †^‚²DÕp?HVAR‹i?MVAR^`?STATN'& …6/l »@¡ˆ 0‚œ>6$ †.¡[sÍ‘B¼ÏîíÃljP¥Û€Ê©³Rû¯p7w¤pºRwuc÷QÆT°]=¸àâ¾³ÕìÿÿÿÿÏN&cŒn³n€€†•Yÿÿ Qº›GÊ¥–
+=== SSL
+subject=CN=mw-projekt-navigation.com
+issuer=C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36
+notBefore=Aug 18 00:00:00 2026 GMT
+notAfter=Feb 24 23:59:59 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:mw-projekt-navigation.com, DNS:www.mw-projekt-navigation.com
+=== gzip
+Content-Encoding: gzip
