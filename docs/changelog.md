@@ -31,3 +31,7 @@
 ## 2026-10-21 (Nur noch ein Orange)
 - Das dunklere Text-Orange (#B9430B) und das Hover-Orange (#E2541A) sind überall entfernt. Schrift, Links, Tags, Kennzahlen, Buttons und Hover nutzen jetzt nur noch das Logo-Orange #FC6820 (tools/farben.py). Im Browser auf allen 10 Seiten geprüft. Wunsch von Antoine.
 - Hinweis: Orange als Schrift auf Weiß hat einen Kontrast von 2,9:1. PageSpeed zieht dafür bei Barrierefreiheit Punkte ab, auf das Ranking hat das kaum Einfluss.
+
+## 2026-11-26 (Bing Webmaster Tools)
+- Bestätigungsdatei BingSiteAuth.xml ins Hauptverzeichnis gelegt, damit Bing die Seite in den Bing Webmaster Tools freischaltet.
+- Wunsch von Antoine: Seite bei Bing und damit auch für Copilot und die ChatGPT-Suche anmelden.
